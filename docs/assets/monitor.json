@@ -20,7 +20,7 @@
      "weather_event": true
     }
    ],
-   "false_alarm_rate_per_year": 0.8291713961407492,
+   "false_alarm_rate_per_year": 0.8226351351351351,
    "tuning_target_per_year": 1.0,
    "injection": [
     {
@@ -32,24 +32,24 @@
     {
      "delta": -0.1,
      "n": 24,
-     "detected_share": 0.375,
-     "median_delay_days": 13.0
+     "detected_share": 0.4166666666666667,
+     "median_delay_days": 19.0
     },
     {
      "delta": -0.05,
      "n": 24,
-     "detected_share": 0.08333333333333333,
-     "median_delay_days": 12.0
+     "detected_share": 0.041666666666666664,
+     "median_delay_days": 24.0
     },
     {
      "delta": 0.1,
      "n": 24,
-     "detected_share": 0.7083333333333334,
-     "median_delay_days": 16.0
+     "detected_share": 0.6666666666666666,
+     "median_delay_days": 13.5
     }
    ],
    "recent_alarms": [],
-   "last_data_date": "2026-11-29"
+   "last_data_date": "2026-12-06"
   },
   "Bus": {
    "h": 16.0,
@@ -90,20 +90,20 @@
      "weather_event": true
     }
    ],
-   "false_alarm_rate_per_year": 2.902099886492622,
+   "false_alarm_rate_per_year": 2.879222972972973,
    "tuning_target_per_year": 1.0,
    "injection": [
     {
      "delta": -0.2,
      "n": 24,
      "detected_share": 1.0,
-     "median_delay_days": 5.0
+     "median_delay_days": 6.5
     },
     {
      "delta": -0.1,
      "n": 24,
-     "detected_share": 0.375,
-     "median_delay_days": 12.0
+     "detected_share": 0.3333333333333333,
+     "median_delay_days": 12.5
     },
     {
      "delta": -0.05,
@@ -115,11 +115,11 @@
      "delta": 0.1,
      "n": 24,
      "detected_share": 0.5416666666666666,
-     "median_delay_days": 10.0
+     "median_delay_days": 11.0
     }
    ],
    "recent_alarms": [],
-   "last_data_date": "2026-11-29"
+   "last_data_date": "2026-12-06"
   },
   "LIRR": {
    "h": 19.5,
@@ -180,7 +180,7 @@
      "weather_event": true
     }
    ],
-   "false_alarm_rate_per_year": 4.560442678774121,
+   "false_alarm_rate_per_year": 4.524493243243243,
    "tuning_target_per_year": 1.0,
    "injection": [
     {
@@ -192,24 +192,24 @@
     {
      "delta": -0.1,
      "n": 24,
-     "detected_share": 0.6666666666666666,
-     "median_delay_days": 10.5
+     "detected_share": 0.5416666666666666,
+     "median_delay_days": 13.0
     },
     {
      "delta": -0.05,
      "n": 24,
      "detected_share": 0.125,
-     "median_delay_days": 7.0
+     "median_delay_days": 19.0
     },
     {
      "delta": 0.1,
      "n": 24,
      "detected_share": 0.5416666666666666,
-     "median_delay_days": 13.0
+     "median_delay_days": 14.0
     }
    ],
    "recent_alarms": [],
-   "last_data_date": "2026-11-29"
+   "last_data_date": "2026-12-06"
   },
   "MNR": {
    "h": 23.5,
@@ -235,36 +235,36 @@
      "weather_event": false
     }
    ],
-   "false_alarm_rate_per_year": 1.6583427922814984,
+   "false_alarm_rate_per_year": 1.6452702702702702,
    "tuning_target_per_year": 1.0,
    "injection": [
     {
      "delta": -0.2,
      "n": 24,
      "detected_share": 1.0,
-     "median_delay_days": 6.5
+     "median_delay_days": 7.5
     },
     {
      "delta": -0.1,
      "n": 24,
      "detected_share": 0.3333333333333333,
-     "median_delay_days": 13.5
+     "median_delay_days": 18.0
     },
     {
      "delta": -0.05,
      "n": 24,
      "detected_share": 0.041666666666666664,
-     "median_delay_days": 1.0
+     "median_delay_days": 24.0
     },
     {
      "delta": 0.1,
      "n": 24,
      "detected_share": 0.3333333333333333,
-     "median_delay_days": 12.5
+     "median_delay_days": 11.5
     }
    ],
    "recent_alarms": [],
-   "last_data_date": "2026-11-29"
+   "last_data_date": "2026-12-06"
   },
   "BT": {
    "h": 24.5,
@@ -280,7 +280,7 @@
      "weather_event": true
     }
    ],
-   "false_alarm_rate_per_year": 0.8329532497149373,
+   "false_alarm_rate_per_year": 0.8226351351351351,
    "tuning_target_per_year": 1.0,
    "injection": [
     {
@@ -292,33 +292,33 @@
     {
      "delta": -0.1,
      "n": 24,
-     "detected_share": 0.9583333333333334,
-     "median_delay_days": 10.0
+     "detected_share": 0.9166666666666666,
+     "median_delay_days": 10.5
     },
     {
      "delta": -0.05,
      "n": 24,
      "detected_share": 0.08333333333333333,
-     "median_delay_days": 6.0
+     "median_delay_days": 26.0
     },
     {
      "delta": 0.1,
      "n": 24,
-     "detected_share": 0.9583333333333334,
+     "detected_share": 0.9166666666666666,
      "median_delay_days": 12.0
     }
    ],
    "recent_alarms": [],
-   "last_data_date": "2026-11-25"
+   "last_data_date": "2026-12-06"
   }
  },
  "live": {
-  "n_forecast_files": 4,
+  "n_forecast_files": 5,
   "status": "scored",
-  "recent_wape": 0.041380059182515735,
+  "recent_wape": 0.03116962466541687,
   "threshold": 0.0799441018074232,
   "alert": false,
   "backtest_median": 0.03746272588387996,
-  "n_scored_forecasts": 185
+  "n_scored_forecasts": 249
  }
 }
